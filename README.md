@@ -15,11 +15,12 @@ Hi! I'm **Soundararajan**, a **Full-Stack Software Engineer** focused on buildin
 
 ## 🚀 Featured Projects
 
-- **[Delivery-App (Broiler360)](https://github.com/Soundararajan102/Delivery-App)** — Full-stack ordering & live delivery platform built with **NestJS 11, Prisma, PostgreSQL, Socket.IO & Expo React Native**, deployed via **Dokploy** with **GitHub Actions** APK builds.
-- **[RealEstate_Software (MSP Properties)](https://github.com/Soundararajan102/RealEstate_Software)** — Enterprise real estate CRM & installment tracking system using **Next.js 16, NestJS, TypeScript, Tailwind CSS, Prisma, PostgreSQL & Docker Compose** with JWT RBAC.
-- **[Inventory_Management_Software (Electro Hub POS)](https://github.com/Soundararajan102/Inventory_Management_Software)** — Offline-first native desktop POS & inventory app powered by **React 19, Vite, Tailwind CSS v4, Tauri v2 (Rust) & SQLite**.
 - **[Admission_Dokploy](https://github.com/Soundararajan102/Admission_Dokploy)** — Full-stack college admissions portal using **FastAPI, PostgreSQL & React/Vite**, hosted on **Dokploy + Vercel**.
+- **[Broiler360 (Google Play)](https://play.google.com/store/apps/details?id=com.durozen.brolier360)** — Published Android app on Google Play for mobile-first retail POS, billing, and real-time inventory management.
+- **[Inventory_Management_Software (Electro Hub POS)](https://github.com/Soundararajan102/Inventory_Management_Software)** — Offline-first native desktop POS & inventory app powered by **React 19, Vite, Tailwind CSS v4, Tauri v2 (Rust) & SQLite**.
 - **[EMI-track](https://github.com/Soundararajan102/EMI-track)** — Mobile EMI & loan tracker built with **React Native (Expo)** featuring native Android scheduled reminders and optimized `arm64-v8a` APK releases.
+- **[RAMS Construct Ltd](https://ramsconstruct.co.uk/)** — Production website for a UK-based residential and commercial construction & infrastructure company.
+- **[Bharathi Matric Higher Secondary School](https://knp-bharathimhss.com/)** — Official website for Bharathi Matric Higher Secondary School in Kalappanaickenpatti, Namakkal.
 
 ---
 
@@ -37,7 +38,7 @@ Hi! I'm **Soundararajan**, a **Full-Stack Software Engineer** focused on buildin
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,postman,vercel,bash,figma&perline=8" alt="IDEs and Tools">
+    <img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,vercel,bash,figma&perline=8" alt="IDEs and Tools">
   </a>
 </p>
 
