@@ -18,7 +18,7 @@ Hi! I'm **Soundararajan**, a **Full-Stack Software Engineer** focused on buildin
 - **[Delivery-App (Broiler360)](https://github.com/Soundararajan102/Delivery-App)** — Full-stack ordering & live delivery platform built with **NestJS 11, Prisma, PostgreSQL, Socket.IO & Expo React Native**, deployed via **Dokploy** with **GitHub Actions** APK builds.
 - **[RealEstate_Software (MSP Properties)](https://github.com/Soundararajan102/RealEstate_Software)** — Enterprise real estate CRM & installment tracking system using **Next.js 16, NestJS, TypeScript, Tailwind CSS, Prisma, PostgreSQL & Docker Compose** with JWT RBAC.
 - **[Inventory_Management_Software (Electro Hub POS)](https://github.com/Soundararajan102/Inventory_Management_Software)** — Offline-first native desktop POS & inventory app powered by **React 19, Vite, Tailwind CSS v4, Tauri v2 (Rust) & SQLite**.
-- **[Admission_Dokploy](https://github.com/Soundararajan102/Admission_Dokploy)** — Full-stack college admissions portal using **FastAPI, PostgreSQL & React/Vite**, hosted on **Dokploy + Vercel** ([Live](https://admission-dokploy.vercel.app)).
+- **[Admission_Dokploy](https://github.com/Soundararajan102/Admission_Dokploy)** — Full-stack college admissions portal using **FastAPI, PostgreSQL & React/Vite**, hosted on **Dokploy + Vercel**.
 - **[EMI-track](https://github.com/Soundararajan102/EMI-track)** — Mobile EMI & loan tracker built with **React Native (Expo)** featuring native Android scheduled reminders and optimized `arm64-v8a` APK releases.
 
 ---
